@@ -1,0 +1,23 @@
+# 1. Ignore the entire PrestaShop codebase to keep the repo clean
+ps-code/*
+
+# 2. EXCEPTION: Track your custom theme (replace with your actual theme folder name)
+!ps-code/themes/your-theme-name/
+
+# 3. EXCEPTION: Track your custom modules (replace with your actual module folder names)
+!ps-code/modules/your-module-name/
+!ps-code/modules/another-custom-module/
+
+# 4. EXCEPTION: Track any specific overrides you write
+!ps-code/override/
+
+# 5. Ignore standard system and dependency files
+.DS_Store
+node_modules/
+vendor/
+npm-debug.log
+yarn-error.log
+
+# 6. Ignore IDE configuration files
+.idea/
+.vscode/
